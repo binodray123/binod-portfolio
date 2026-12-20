@@ -120,7 +120,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
               size="md"
               showArrow
             >
-              View Project
+              View Live Website
             </Button>
 
             {project.githubUrl && (

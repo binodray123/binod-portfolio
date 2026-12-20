@@ -8,17 +8,31 @@ import { projectsData } from "@/data/projects";
 export function Projects() {
   const [filter, setFilter] = useState<string>("All");
 
-  const categories = ["All", "Full-Stack Web App", "E-Commerce", "Corporate / CMS"];
+  const categories = [
+    "All",
+    "Business & Corporate",
+    "Healthcare",
+    "Hospitality & Travel",
+    "E-Commerce",
+  ];
 
   const filteredProjects =
     filter === "All"
       ? projectsData
       : projectsData.filter((p) => {
-          if (filter === "Corporate / CMS") {
+          if (filter === "Business & Corporate") {
             return (
-              p.category === "Corporate / CMS" ||
-              p.category === "Travel & Tourism" ||
-              p.category === "Healthcare Agency"
+              p.category === "Accounting / Business" ||
+              p.category === "Business / Corporate"
+            );
+          }
+          if (filter === "Healthcare") {
+            return p.category === "Healthcare / Chiropractic";
+          }
+          if (filter === "Hospitality & Travel") {
+            return (
+              p.category === "Hospitality / Restaurant" ||
+              p.category === "Travel & Tourism"
             );
           }
           return p.category === filter;

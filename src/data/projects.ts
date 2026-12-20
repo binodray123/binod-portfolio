@@ -3,7 +3,13 @@ export interface Project {
   number: string;
   title: string;
   subtitle: string;
-  category: "Full-Stack Web App" | "E-Commerce" | "Corporate / CMS" | "Travel & Tourism" | "Healthcare Agency";
+  category:
+    | "Accounting / Business"
+    | "Healthcare / Chiropractic"
+    | "Hospitality / Restaurant"
+    | "Business / Corporate"
+    | "E-Commerce"
+    | "Travel & Tourism";
   description: string;
   impact: string;
   image: string;
@@ -16,25 +22,72 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
-    id: "nepal-cancer-hospital",
+    id: "cloudpath-accounting",
     number: "01",
-    title: "Nepal Cancer Hospital",
-    subtitle: "Healthcare Application & Administrative Portal",
-    category: "Full-Stack Web App",
+    title: "CloudPath Accounting",
+    subtitle: "Online CPA Firm & Financial Services Website",
+    category: "Accounting / Business",
     description:
-      "Comprehensive healthcare web application enabling patients to browse specialized oncology departments, doctor profiles, and vital hospital resources online. Features a secure administrative backend for hospital staff to manage service requests, review medical documents, and coordinate with patient inquiries.",
+      "A professional accounting website designed to present bookkeeping, corporate and personal tax, GST filing, payroll, and CFO advisory services with a clean layout, fixed monthly pricing, and user-friendly navigation.",
     impact:
-      "Modernized patient access to hospital services and streamlined administrative triage with automated documentation workflows.",
-    image: "/images/projects/nepal-cancer.png",
-    technologies: ["Laravel", "PHP", "MySQL", "JavaScript", "Bootstrap", "Blade"],
-    liveUrl: "https://application.nch.com.np/",
-    githubUrl: "https://github.com/binodray123",
+      "Streamlined online consultation booking and financial service discovery for Alberta small businesses with clear messaging and accessible service pages.",
+    image: "/images/projects/cloudpath-accounting.png",
+    technologies: ["Responsive Design", "HTML5", "CSS3", "JavaScript", "SEO", "Booking Flow"],
+    liveUrl: "https://cloudpathaccounting.ca/",
     featured: true,
-    year: "2025"
+    year: "2026"
+  },
+  {
+    id: "royal-city-chiropractic",
+    number: "02",
+    title: "Royal City Chiropractic",
+    subtitle: "Chiropractic Clinic & Appointment Booking Website",
+    category: "Healthcare / Chiropractic",
+    description:
+      "A professional chiropractic clinic website featuring healthcare services, treatment information, conditions treated, patient resources, and online appointment booking functionality for a clinic in Guelph, Ontario.",
+    impact:
+      "Simplified patient access to gentle chiropractic care with prominent same-week online booking, clear clinic details, and structured health resources.",
+    image: "/images/projects/royal-city-chiropractic.png",
+    technologies: ["WordPress", "PHP", "Block Editor", "Contact Form 7", "Responsive Design", "SEO"],
+    liveUrl: "https://guelphchiropractor.com/",
+    featured: true,
+    year: "2026"
+  },
+  {
+    id: "the-everest-pass",
+    number: "03",
+    title: "The Everest Pass",
+    subtitle: "Pub & Grill Restaurant Website — Coleman, Alberta",
+    category: "Hospitality / Restaurant",
+    description:
+      "A responsive website for The Everest Pass Pub & Grill showcasing authentic Himalayan cuisine, classic pub favorites, menu highlights, table reservations, and online ordering through an engaging, easy-to-navigate interface.",
+    impact:
+      "Created an inviting digital dining experience with direct reservation pathways, menu browsing, and streamlined online ordering.",
+    image: "/images/projects/the-everest-pass.png",
+    technologies: ["WordPress", "Custom Theme", "Block Editor", "Contact Form 7", "PHP", "Responsive Design"],
+    liveUrl: "https://theeverestpass.ca/",
+    featured: true,
+    year: "2026"
+  },
+  {
+    id: "evp-center",
+    number: "04",
+    title: "EVP Center",
+    subtitle: "Edmonton Volleyball Facility & Programs Portal",
+    category: "Business / Corporate",
+    description:
+      "A structured and accessible website for Edmonton's premier volleyball facility, communicating programs, youth camps, lessons, court rentals, pickleball, fitness, and events with integrated online registration.",
+    impact:
+      "Unified program information, event scheduling, court rental inquiries, and WooCommerce registration checkout into one accessible platform.",
+    image: "/images/projects/evp-center.png",
+    technologies: ["WordPress", "Elementor Pro", "WooCommerce", "Square Payments", "PHP", "Responsive Design"],
+    liveUrl: "https://evpcenter.com/",
+    featured: true,
+    year: "2026"
   },
   {
     id: "pabis-collection",
-    number: "02",
+    number: "05",
     title: "Pabis Collection",
     subtitle: "Curated Fashion E-Commerce Platform",
     category: "E-Commerce",
@@ -50,42 +103,8 @@ export const projectsData: Project[] = [
     year: "2025"
   },
   {
-    id: "brand-adelaide",
-    number: "03",
-    title: "BrandAdelaide",
-    subtitle: "Creative Agency Digital Showcase",
-    category: "Corporate / CMS",
-    description:
-      "Modern, visually arresting digital agency website built with WordPress and Elementor. Features brand storytelling sections, dynamic case studies via ConeBlog, and high-conversion client intake funnels with Contact Form 7.",
-    impact:
-      "Elevated brand positioning for an Australian creative agency with engaging typography, responsive layouts, and clear lead capture.",
-    image: "/images/projects/brand-adelaide.png",
-    technologies: ["WordPress", "Elementor", "PHP", "ConeBlog", "Contact Form 7", "CSS3"],
-    liveUrl: "https://brandadelaide.com/",
-    githubUrl: "https://github.com/binodray123",
-    featured: true,
-    year: "2024"
-  },
-  {
-    id: "clean-sydney-clean",
-    number: "04",
-    title: "Clean Sydney Clean",
-    subtitle: "Commercial & Residential Services Platform",
-    category: "Corporate / CMS",
-    description:
-      "High-converting commercial and residential cleaning services platform based in Sydney, Australia. Encompasses end-of-lease, office, and residential booking pathways with interactive service pricing calculators and location-specific pages.",
-    impact:
-      "Streamlined local SEO structure and customer booking inquiries with an intuitive mobile-first interface.",
-    image: "/images/projects/clean-sydney.png",
-    technologies: ["WordPress", "Elementor", "HTML5", "CSS3", "JavaScript", "Responsive Design"],
-    liveUrl: "https://cleansydneyclean.com.au/",
-    githubUrl: "https://github.com/binodray123",
-    featured: true,
-    year: "2024"
-  },
-  {
     id: "expedition-explorers",
-    number: "05",
+    number: "06",
     title: "Expedition Explorers",
     subtitle: "Adventure Tourism & Tour Booking Portal",
     category: "Travel & Tourism",
@@ -96,23 +115,6 @@ export const projectsData: Project[] = [
     image: "/images/projects/expedition-explorer.png",
     technologies: ["WordPress", "Elementor", "HTML5", "MySQL", "CSS3", "JavaScript"],
     liveUrl: "https://expeditionexplorers.com.au/",
-    githubUrl: "https://github.com/binodray123",
-    featured: true,
-    year: "2024"
-  },
-  {
-    id: "care-bridge-nursing",
-    number: "06",
-    title: "Care Bridge Nursing",
-    subtitle: "Healthcare Staffing & Recruitment Portal",
-    category: "Healthcare Agency",
-    description:
-      "Australian healthcare recruitment portal connecting accredited nursing staff with aged care institutions and private care providers. Features dual-user pathways for facilities requesting urgent shifts and healthcare professionals applying for placement.",
-    impact:
-      "Accelerated clinical talent acquisition and facility staffing requests with straightforward verification and application flows.",
-    image: "/images/projects/carebridge-nursing.png",
-    technologies: ["WordPress", "Elementor", "HTML5", "CSS3", "PHP", "Responsive Design"],
-    liveUrl: "https://carebridgenursing.com.au/",
     githubUrl: "https://github.com/binodray123",
     featured: true,
     year: "2024"
